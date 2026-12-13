@@ -7,3 +7,11 @@ def ajouter_etudiant(id, nom, prenom):
     e = Etudiant(id, nom, prenom)
     etudiants.append(e)
     return e
+
+
+def supprimer_etudiant(id):
+    for e in etudiants:
+        if e.id == id:
+            etudiants.remove(e)
+            return True
+    return False
