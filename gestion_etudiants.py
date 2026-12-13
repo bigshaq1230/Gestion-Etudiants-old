@@ -15,3 +15,8 @@ def supprimer_etudiant(id):
             etudiants.remove(e)
             return True
     return False
+
+
+def afficher_etudiants():
+    for e in etudiants:
+        print(e)
