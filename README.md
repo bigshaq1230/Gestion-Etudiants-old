@@ -1,6 +1,6 @@
 # Gestion-Etudiants
 Application de gestion des étudiants et de leurs notes.
-Lancement : python main.py
+Lancement : python3 main.py
 
 ## Structure
 - etudiant.py : classe Etudiant
