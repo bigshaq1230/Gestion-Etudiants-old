@@ -20,3 +20,7 @@ def supprimer_etudiant(id):
 def afficher_etudiants():
     for e in etudiants:
         print(e)
+
+
+def rechercher_etudiant(id):
+    return next((e for e in etudiants if e.id == id), None)

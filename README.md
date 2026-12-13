@@ -1,5 +1,5 @@
 # Gestion-Etudiants
-Application web de gestion des étudiants et de leurs notes (ISIMS).
+Application web de gestion des étudiants (ajout, suppression, recherche) et de leurs notes (ISIMS).
 Lancement : python main.py
 
 ## Structure
